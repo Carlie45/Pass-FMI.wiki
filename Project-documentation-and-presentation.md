@@ -1,2 +1,0 @@
-* Documentation: https://docs.google.com/document/d/11f9QeALsM6bY-E7hHPLDyLbHJQQ779NdhIH8UgwcMMA/edit?usp=sharing
-* Presentation: https://docs.google.com/presentation/d/1zyhAe8Xf5-RrWK0bWdhBWuGHkVrLrMbp4shQTKbyiXY/edit?usp=sharing
